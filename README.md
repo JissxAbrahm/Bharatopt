@@ -52,7 +52,7 @@ Example:
 - Sparse model input is accepted, with dense normal-equation factorization intentionally limited to small instances.
 
 ### GPU
-The NVIDIA path is GPU-resident PDHG:
+ The NVIDIA path is GPU-resident PDHG:
 - CSR matrix and solver vectors uploaded once.
 - cuSPARSE for A x and A^T y.
 - cuBLAS for dot products and norms.
