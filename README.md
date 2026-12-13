@@ -8,7 +8,7 @@ BharatOpt is a from-scratch sparse mathematical optimization engine. The core is
 
 ## Implemented engine
 
-### LP
+###  LP
 - General sparse CSR matrix representation.
 - LP form: min c^T x subject to l_c <= A x <= u_c and l_x <= x <= u_x.
 - Projected primal-dual hybrid-gradient style iterations.
